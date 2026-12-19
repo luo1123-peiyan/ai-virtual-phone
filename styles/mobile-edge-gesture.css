@@ -1,0 +1,5 @@
+/* Prevent horizontal overscroll from chaining into browser history gestures where supported. */
+html,
+body {
+  overscroll-behavior-x: none;
+}
